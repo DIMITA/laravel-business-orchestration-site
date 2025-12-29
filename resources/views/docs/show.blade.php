@@ -44,7 +44,7 @@
 
 <!-- Edit on GitHub -->
 <div class="mt-8 pt-8 border-t border-gray-200">
-    <a href="https://github.com/DIMITA/laravel-business-orchestration-site/edit/main/resources/content/docs/{{ $slug }}.md" target="_blank" class="inline-flex items-center text-gray-600 hover:text-gray-900">
+    <a href="https://github.com/DIMITA/laravel-business-orchestration-site/edit/master/resources/content/docs/{{ $slug }}.md" target="_blank" class="inline-flex items-center text-gray-600 hover:text-gray-900">
         <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
             <path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"></path>
             <path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"></path>
